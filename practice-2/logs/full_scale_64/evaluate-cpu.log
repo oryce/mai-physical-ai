@@ -1,0 +1,165 @@
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+../mai-physical-ai/practice-2/.venv/lib/python3.12/site-packages/jax/_src/core.py:691: RuntimeWarning: overflow encountered in cast
+  c_arg = dtypes.canonicalize_value(arg)
+logs/full_scale_64/model_1000.pt: SR=0/10
+MESA-EGL: warning: Not allowed to force software rendering when API explicitly selects a hardware device.
+
+  0%|          | 0/76 [00:00<?, ?it/s]
+  1%|▏         | 1/76 [00:00<00:27,  2.73it/s]
+  4%|▍         | 3/76 [00:00<00:11,  6.38it/s]
+  7%|▋         | 5/76 [00:00<00:08,  8.38it/s]
+  9%|▉         | 7/76 [00:00<00:07,  9.58it/s]
+ 12%|█▏        | 9/76 [00:01<00:06, 10.21it/s]
+ 14%|█▍        | 11/76 [00:01<00:06, 10.52it/s]
+ 17%|█▋        | 13/76 [00:01<00:05, 10.80it/s]
+ 20%|█▉        | 15/76 [00:01<00:05, 10.97it/s]
+ 22%|██▏       | 17/76 [00:01<00:05, 11.07it/s]
+ 25%|██▌       | 19/76 [00:01<00:05, 10.91it/s]
+ 28%|██▊       | 21/76 [00:02<00:05, 10.91it/s]
+ 30%|███       | 23/76 [00:02<00:04, 10.98it/s]
+ 33%|███▎      | 25/76 [00:02<00:04, 11.07it/s]
+ 36%|███▌      | 27/76 [00:02<00:04, 11.27it/s]
+ 38%|███▊      | 29/76 [00:02<00:04, 11.43it/s]
+ 41%|████      | 31/76 [00:02<00:03, 11.37it/s]
+ 43%|████▎     | 33/76 [00:03<00:03, 11.47it/s]
+ 46%|████▌     | 35/76 [00:03<00:03, 11.37it/s]
+ 49%|████▊     | 37/76 [00:03<00:03, 11.26it/s]
+ 51%|█████▏    | 39/76 [00:03<00:03, 11.34it/s]
+ 54%|█████▍    | 41/76 [00:03<00:03, 11.27it/s]
+ 57%|█████▋    | 43/76 [00:04<00:02, 11.35it/s]
+ 59%|█████▉    | 45/76 [00:04<00:02, 11.38it/s]
+ 62%|██████▏   | 47/76 [00:04<00:02, 11.36it/s]
+ 64%|██████▍   | 49/76 [00:04<00:02, 11.37it/s]
+ 67%|██████▋   | 51/76 [00:04<00:02, 11.31it/s]
+ 70%|██████▉   | 53/76 [00:04<00:02, 11.37it/s]
+ 72%|███████▏  | 55/76 [00:05<00:01, 11.40it/s]
+ 75%|███████▌  | 57/76 [00:05<00:01, 11.34it/s]
+ 78%|███████▊  | 59/76 [00:05<00:01, 11.23it/s]
+ 80%|████████  | 61/76 [00:05<00:01, 11.27it/s]
+ 83%|████████▎ | 63/76 [00:05<00:01, 11.37it/s]
+ 86%|████████▌ | 65/76 [00:05<00:00, 11.41it/s]
+ 88%|████████▊ | 67/76 [00:06<00:00, 11.49it/s]
+ 91%|█████████ | 69/76 [00:06<00:00, 11.49it/s]
+ 93%|█████████▎| 71/76 [00:06<00:00, 11.38it/s]
+ 96%|█████████▌| 73/76 [00:06<00:00, 11.35it/s]
+ 99%|█████████▊| 75/76 [00:06<00:00, 11.22it/s]
+100%|██████████| 76/76 [00:06<00:00, 10.91it/s]
+<LOCAL_PATH> RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+logs/default_reference_cpu/model_1000.pt: SR=9/10
+
+  0%|          | 0/76 [00:00<?, ?it/s]
+  1%|▏         | 1/76 [00:00<00:08,  8.86it/s]
+  4%|▍         | 3/76 [00:00<00:06, 11.01it/s]
+  7%|▋         | 5/76 [00:00<00:06, 11.57it/s]
+  9%|▉         | 7/76 [00:00<00:05, 11.77it/s]
+ 12%|█▏        | 9/76 [00:00<00:05, 11.78it/s]
+ 14%|█▍        | 11/76 [00:00<00:05, 11.67it/s]
+ 17%|█▋        | 13/76 [00:01<00:05, 11.50it/s]
+ 20%|█▉        | 15/76 [00:01<00:05, 11.50it/s]
+ 22%|██▏       | 17/76 [00:01<00:05, 11.73it/s]
+ 25%|██▌       | 19/76 [00:01<00:04, 11.74it/s]
+ 28%|██▊       | 21/76 [00:01<00:04, 11.72it/s]
+ 30%|███       | 23/76 [00:01<00:04, 11.82it/s]
+ 33%|███▎      | 25/76 [00:02<00:04, 11.86it/s]
+ 36%|███▌      | 27/76 [00:02<00:04, 11.74it/s]
+ 38%|███▊      | 29/76 [00:02<00:04, 11.74it/s]
+ 41%|████      | 31/76 [00:02<00:03, 11.64it/s]
+ 43%|████▎     | 33/76 [00:02<00:03, 11.57it/s]
+ 46%|████▌     | 35/76 [00:03<00:03, 10.34it/s]
+ 49%|████▊     | 37/76 [00:03<00:03, 10.48it/s]
+ 51%|█████▏    | 39/76 [00:03<00:03, 10.13it/s]
+ 54%|█████▍    | 41/76 [00:03<00:03, 10.35it/s]
+ 57%|█████▋    | 43/76 [00:03<00:03, 10.25it/s]
+ 59%|█████▉    | 45/76 [00:04<00:02, 10.36it/s]
+ 62%|██████▏   | 47/76 [00:04<00:02, 10.48it/s]
+ 64%|██████▍   | 49/76 [00:04<00:02, 10.49it/s]
+ 67%|██████▋   | 51/76 [00:04<00:02, 10.42it/s]
+ 70%|██████▉   | 53/76 [00:04<00:02, 10.29it/s]
+ 72%|███████▏  | 55/76 [00:05<00:02,  9.80it/s]
+ 74%|███████▎  | 56/76 [00:05<00:02,  9.29it/s]
+ 75%|███████▌  | 57/76 [00:05<00:02,  9.42it/s]
+ 76%|███████▋  | 58/76 [00:05<00:01,  9.25it/s]
+ 79%|███████▉  | 60/76 [00:05<00:01,  9.68it/s]
+ 80%|████████  | 61/76 [00:05<00:01,  9.73it/s]
+ 83%|████████▎ | 63/76 [00:05<00:01, 10.11it/s]
+ 86%|████████▌ | 65/76 [00:06<00:01, 10.31it/s]
+ 88%|████████▊ | 67/76 [00:06<00:00,  9.92it/s]
+ 89%|████████▉ | 68/76 [00:06<00:00,  9.76it/s]
+ 91%|█████████ | 69/76 [00:06<00:00,  9.12it/s]
+ 92%|█████████▏| 70/76 [00:06<00:00,  9.02it/s]
+ 93%|█████████▎| 71/76 [00:06<00:00,  9.16it/s]
+ 95%|█████████▍| 72/76 [00:06<00:00,  8.33it/s]
+ 96%|█████████▌| 73/76 [00:07<00:00,  7.99it/s]
+ 97%|█████████▋| 74/76 [00:07<00:00,  7.59it/s]
+100%|██████████| 76/76 [00:07<00:00,  8.68it/s]
+100%|██████████| 76/76 [00:07<00:00, 10.31it/s]

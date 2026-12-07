@@ -1,0 +1,102 @@
+[
+  {
+    "seed": 42,
+    "steps": 150,
+    "reward": 490.0088923573494,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.23347020704696012,
+    "max_cube_z_m": 0.030526641756296158,
+    "initial_error_m": 0.22820131480693817
+  },
+  {
+    "seed": 43,
+    "steps": 150,
+    "reward": 425.4661927819252,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.4349570426360348,
+    "max_cube_z_m": 0.04083795100450516,
+    "initial_error_m": 0.38684868812561035
+  },
+  {
+    "seed": 44,
+    "steps": 150,
+    "reward": 511.04218143224716,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.4483921042233631,
+    "max_cube_z_m": 0.030352670699357986,
+    "initial_error_m": 0.4247001111507416
+  },
+  {
+    "seed": 45,
+    "steps": 150,
+    "reward": 493.3281897306442,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.3810163208662608,
+    "max_cube_z_m": 0.030792759731411934,
+    "initial_error_m": 0.3732817471027374
+  },
+  {
+    "seed": 46,
+    "steps": 150,
+    "reward": 476.49854677915573,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.39687118451376713,
+    "max_cube_z_m": 0.029999999329447746,
+    "initial_error_m": 0.3968290090560913
+  },
+  {
+    "seed": 47,
+    "steps": 150,
+    "reward": 474.0117228627205,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.35687727593719554,
+    "max_cube_z_m": 0.033677492290735245,
+    "initial_error_m": 0.2982856333255768
+  },
+  {
+    "seed": 48,
+    "steps": 150,
+    "reward": 501.41005235910416,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.36866549154524286,
+    "max_cube_z_m": 0.03026021271944046,
+    "initial_error_m": 0.3632062077522278
+  },
+  {
+    "seed": 49,
+    "steps": 150,
+    "reward": 487.09050369262695,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.43626830034115993,
+    "max_cube_z_m": 0.030327200889587402,
+    "initial_error_m": 0.43559378385543823
+  },
+  {
+    "seed": 50,
+    "steps": 150,
+    "reward": 516.3860226273537,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.38596655415461806,
+    "max_cube_z_m": 0.030750680714845657,
+    "initial_error_m": 0.38861268758773804
+  },
+  {
+    "seed": 51,
+    "steps": 150,
+    "reward": 474.64100074768066,
+    "grasp": false,
+    "success": false,
+    "final_error_m": 0.38477409619552205,
+    "max_cube_z_m": 0.029999999329447746,
+    "initial_error_m": 0.383508563041687
+  }
+]

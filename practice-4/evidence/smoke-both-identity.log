@@ -1,0 +1,12 @@
+Device: cpu
+Loaded 20 episodes, 784 steps from dataset/pilot_egl
+Loaded 2 episodes, 132 steps from dataset/pilot_final_writer
+
+Обучение: smoke_both_identity
+  Train: 784 steps | Eval: 132 steps
+  Epochs: 1 | Batch: 64 | LR: 0.0001
+
+Epoch   1/1 | train_loss: 0.4754 | eval_loss: 0.4295 | 7s
+
+Checkpoint saved: logs/smoke_both_identity/checkpoints/last.pt
+Best checkpoint: logs/smoke_both_identity/checkpoints/best.pt (epoch 1, eval_loss=0.4295)

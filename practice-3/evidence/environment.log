@@ -1,0 +1,3 @@
+2.7.1+rocm6.3 6.3.42131-fa1d09cbd AMD Radeon Graphics (15674114048, 17095983104) 3.3.7 0.4.4 1.0.28
+_CudaDeviceProperties(name='AMD Radeon Graphics', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, L2_cache_size=8MB) (13845397504, 17095983104)
+0.0004922649241052568 1.6116346277005504 408944640

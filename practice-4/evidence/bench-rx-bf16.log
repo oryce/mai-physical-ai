@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "../mai-physical-ai/practice-4/ap-physiclaai-4/../bench_bc.py", line 94, in <module>
+    main()
+  File "../mai-physical-ai/practice-4/ap-physiclaai-4/../bench_bc.py", line 24, in main
+    gpu = next(i for i in range(torch.cuda.device_count())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

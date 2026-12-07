@@ -1,0 +1,59 @@
+
+2026-12-07T02:42:53+03:00 Starting bc_image on RX 9070 XT, BF16 train / FP32 eval
+Device: cuda | train: BF16 autocast | eval: FP32
+Mapped frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Mapped frame cache: ../frame-cache/eval-03227b6de953331c1fa8.npy
+Loaded 200 episodes, 9712 steps from dataset/eval
+
+Обучение: bc_image
+  Train: 458269 steps | Eval: 9712 steps
+  Epochs: 1–100 | Batch: 64 | LR: 0.0001
+
+Epoch   1/100 | train_loss: 0.063030 | eval_loss: 0.045626 | 899.07s | train data wait 125.50s | eval 18.70s | RSS peak 6332 MiB | GPU reserved peak 424 MiB
+Epoch   2/100 | train_loss: 0.037023 | eval_loss: 0.039011 | 876.62s | train data wait 116.70s | eval 16.35s | RSS peak 7317 MiB | GPU reserved peak 424 MiB
+
+2026-12-07T03:14:29+03:00 Starting bc_image on RX 9070 XT, BF16 train / FP32 eval
+Device: cuda | train: BF16 autocast | eval: FP32
+Mapped frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Mapped frame cache: ../frame-cache/eval-03227b6de953331c1fa8.npy
+Loaded 200 episodes, 9712 steps from dataset/eval
+
+Обучение: bc_image
+  Train: 458269 steps | Eval: 9712 steps
+  Epochs: 3–100 | Batch: 64 | LR: 0.0001
+
+Epoch   3/100 | train_loss: 0.030691 | eval_loss: 0.037472 | 1020.29s | train data wait 156.41s | eval 16.17s | RSS peak 4803 MiB | GPU reserved peak 388 MiB
+Epoch   4/100 | train_loss: 0.026830 | eval_loss: 0.035342 | 1055.31s | train data wait 171.74s | eval 16.75s | RSS peak 4803 MiB | GPU reserved peak 466 MiB
+Epoch   5/100 | train_loss: 0.023947 | eval_loss: 0.035567 | 1066.26s | train data wait 168.93s | eval 16.62s | RSS peak 4803 MiB | GPU reserved peak 466 MiB
+Epoch   6/100 | train_loss: 0.021758 | eval_loss: 0.033635 | 1012.71s | train data wait 161.89s | eval 16.32s | RSS peak 4803 MiB | GPU reserved peak 466 MiB
+Epoch   7/100 | train_loss: 0.019982 | eval_loss: 0.033468 | 1066.19s | train data wait 169.86s | eval 16.03s | RSS peak 4803 MiB | GPU reserved peak 466 MiB
+Epoch   8/100 | train_loss: 0.018380 | eval_loss: 0.033648 | 999.86s | train data wait 158.43s | eval 15.53s | RSS peak 4803 MiB | GPU reserved peak 466 MiB
+Epoch   9/100 | train_loss: 0.017051 | eval_loss: 0.033725 | 871.31s | train data wait 114.38s | eval 15.34s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  10/100 | train_loss: 0.015928 | eval_loss: 0.032013 | 941.81s | train data wait 128.22s | eval 16.04s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  11/100 | train_loss: 0.014867 | eval_loss: 0.033116 | 978.24s | train data wait 156.27s | eval 15.91s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  12/100 | train_loss: 0.013896 | eval_loss: 0.033316 | 1087.80s | train data wait 166.07s | eval 15.48s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  13/100 | train_loss: 0.013128 | eval_loss: 0.032014 | 1028.99s | train data wait 189.59s | eval 14.97s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  14/100 | train_loss: 0.012392 | eval_loss: 0.031326 | 1106.21s | train data wait 217.29s | eval 15.18s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  15/100 | train_loss: 0.011706 | eval_loss: 0.031614 | 1047.51s | train data wait 213.76s | eval 15.71s | RSS peak 7499 MiB | GPU reserved peak 466 MiB
+Epoch  16/100 | train_loss: 0.011093 | eval_loss: 0.031689 | 789.48s | train data wait 166.75s | eval 14.09s | RSS peak 9757 MiB | GPU reserved peak 466 MiB
+Epoch  17/100 | train_loss: 0.010527 | eval_loss: 0.032273 | 563.43s | train data wait 11.20s | eval 14.74s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  18/100 | train_loss: 0.010015 | eval_loss: 0.031098 | 732.46s | train data wait 103.58s | eval 14.50s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  19/100 | train_loss: 0.009601 | eval_loss: 0.030609 | 549.22s | train data wait 11.83s | eval 13.87s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  20/100 | train_loss: 0.009107 | eval_loss: 0.031262 | 537.60s | train data wait 2.26s | eval 13.88s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  21/100 | train_loss: 0.008744 | eval_loss: 0.030999 | 538.15s | train data wait 2.27s | eval 13.89s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  22/100 | train_loss: 0.008366 | eval_loss: 0.031988 | 537.88s | train data wait 2.27s | eval 13.87s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  23/100 | train_loss: 0.008003 | eval_loss: 0.031336 | 537.98s | train data wait 2.27s | eval 13.88s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  24/100 | train_loss: 0.007703 | eval_loss: 0.030754 | 537.91s | train data wait 2.25s | eval 13.88s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  25/100 | train_loss: 0.007468 | eval_loss: 0.030430 | 538.13s | train data wait 2.25s | eval 13.88s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  26/100 | train_loss: 0.007148 | eval_loss: 0.030177 | 537.84s | train data wait 2.28s | eval 13.87s | RSS peak 9758 MiB | GPU reserved peak 466 MiB
+Epoch  27/100 | train_loss: 0.006858 | eval_loss: 0.030086 | 538.18s | train data wait 2.26s | eval 13.87s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  28/100 | train_loss: 0.006650 | eval_loss: 0.030061 | 537.75s | train data wait 2.24s | eval 13.87s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  29/100 | train_loss: 0.006398 | eval_loss: 0.030557 | 537.68s | train data wait 2.23s | eval 13.87s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  30/100 | train_loss: 0.006180 | eval_loss: 0.030154 | 537.93s | train data wait 2.24s | eval 13.88s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  31/100 | train_loss: 0.005929 | eval_loss: 0.029720 | 538.16s | train data wait 2.25s | eval 13.88s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  32/100 | train_loss: 0.005803 | eval_loss: 0.029876 | 538.11s | train data wait 2.28s | eval 13.87s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  33/100 | train_loss: 0.005614 | eval_loss: 0.030616 | 537.71s | train data wait 2.30s | eval 13.88s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  34/100 | train_loss: 0.005476 | eval_loss: 0.030607 | 538.16s | train data wait 2.33s | eval 13.88s | RSS peak 9974 MiB | GPU reserved peak 466 MiB
+Epoch  35/100 | train_loss: 0.005297 | eval_loss: 0.029936 | 923.11s | train data wait 128.16s | eval 14.25s | RSS peak 9974 MiB | GPU reserved peak 466 MiB

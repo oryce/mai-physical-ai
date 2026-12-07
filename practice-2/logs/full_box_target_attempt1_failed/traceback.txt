@@ -1,0 +1,24 @@
+---------------------------------------------------------------------------
+ValueError                                Traceback (most recent call last)
+/tmp/physical-ai-example in <cell line: 0>()
+    140 
+    141 t_start = time.time()
+--> 142 runner.learn(
+    143     num_learning_iterations=args.max_iters,
+    144     init_at_random_ep_len=False,
+
+/usr/local/lib/python3.13/dist-packages/rsl_rl/runners/on_policy_runner.py in learn(self, num_learning_iterations, init_at_random_ep_len)
+    106 
+    107                     # Raise if the environment returned NaN or Inf values
+--> 108                     raise_if_nonfinite(nonfinite)
+    109 
+    110                     stop = time.time()
+
+/usr/local/lib/python3.13/dist-packages/rsl_rl/utils/utils.py in raise_if_nonfinite(flags)
+    317     sources = [source for source, value in zip(flags, values) if value]
+    318     if sources:
+--> 319         raise ValueError(
+    320             f"The {', '.join(sources)} returned by the environment contained NaN or Inf values. This usually indicates"
+    321             " a bug in the environment's step() or reset() function."
+
+ValueError: The rewards returned by the environment contained NaN or Inf values. This usually indicates a bug in the environment's step() or reset() function.

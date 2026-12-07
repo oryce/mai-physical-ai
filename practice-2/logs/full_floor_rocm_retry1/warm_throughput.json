@@ -1,0 +1,17 @@
+{
+  "num_envs": 4096,
+  "configured_iterations": 1001,
+  "first_iteration_seconds_including_jit": 23.52,
+  "warm_iterations_1_to_5_seconds": [
+    10.66,
+    11.24,
+    10.8,
+    10.88,
+    11.46
+  ],
+  "warm_median_seconds_per_iteration": 10.88,
+  "warm_median_transitions_per_second": 15058.823529411764,
+  "estimate_1001_seconds_from_learn_start": 10903.52,
+  "peak_sampled_gpu_vram_bytes": 3410137088,
+  "baseline_gpu_vram_bytes": 2327306240
+}

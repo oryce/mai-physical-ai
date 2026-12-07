@@ -1,0 +1,13 @@
+_CudaDeviceProperties(name='AMD Radeon Graphics', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=63346536-3861-6131-3330-633438353664, L2_cache_size=8MB), checkpoint epoch 2, torch threads 1/24
+Mapped frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Fixed rows 64, image shape=(64, 3, 84, 84), image dtype=torch.uint8, pinned=(True, True), device layout=channels_last, train autocast=BF16, no checkpoints written
+reference A: 4.367s for 32 batches; 469.0 frames/s
+nonblocking action: 2.359s for 32 batches; 868.1 frames/s
+  maximum differences from reference A: loss=0; model state=0 (encoder.layer4.1.conv2.weight)
+nonblocking action + loss sync every 8: 2.347s for 32 batches; 872.6 frames/s
+  maximum differences from reference A: loss=0; model state=0 (encoder.layer4.1.conv2.weight)
+reference B: 3.486s for 32 batches; 587.5 frames/s
+  maximum differences from reference A: loss=0; model state=0 (encoder.layer4.1.conv2.weight)
+Device event medians in ms (RGB H2D+layout, normalize, action H2D, forward+loss, backward, Adam): [0.121, 0.038, 0.048, 38.908, 33.359, 1.159]
+Host medians in ms (launch incl. blocking action, terminal loss sync): [56.256, 17.371]

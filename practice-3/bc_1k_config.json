@@ -1,0 +1,34 @@
+{
+  "architecture": {
+    "encoder": "resnet18",
+    "pretrained_encoder": true,
+    "observation_shape": [
+      3,
+      84,
+      84
+    ],
+    "action_dim": 8
+  },
+  "training": {
+    "train_dir": "dataset/train_1k",
+    "eval_dir": "dataset/eval",
+    "exp_name": "bc_1k",
+    "epochs": 100,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "loss": "MSE",
+    "lr": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "cache_frames": true,
+    "autocast_dtype": "bfloat16",
+    "validation_dtype": "float32"
+  },
+  "rollout": {
+    "seed": 999,
+    "episodes": 50,
+    "max_episode_steps": 600,
+    "checkpoint": "../evidence/bc_1k_image_only.pt",
+    "device": "cpu"
+  }
+}

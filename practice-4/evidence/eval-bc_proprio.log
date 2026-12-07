@@ -1,0 +1,2 @@
+Loaded 200 episodes, 9712 steps from dataset/eval
+FP32 eval MSE: 0.02474351 on 9712 frames; epoch=94; checkpoint eval=0.024743505893198427

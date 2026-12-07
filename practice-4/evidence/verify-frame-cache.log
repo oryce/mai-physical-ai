@@ -1,0 +1,11 @@
+Train/eval collected with disjoint episode seeds.
+Decoding frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Mapped frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+dataset/train_10k: RGB, proprio and action identical at 101 sampled indices; 458269 frames across 80 MP4 segments
+Decoding frame cache: ../frame-cache/eval-03227b6de953331c1fa8.npy
+Mapped frame cache: ../frame-cache/eval-03227b6de953331c1fa8.npy
+Loaded 200 episodes, 9712 steps from dataset/eval
+Loaded 200 episodes, 9712 steps from dataset/eval
+dataset/eval: RGB, proprio and action identical at 23 sampled indices; 9712 frames across 2 MP4 segments

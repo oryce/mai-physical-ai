@@ -1,0 +1,10 @@
+Device: cpu
+Model: bc
+Checkpoint: logs/smoke_proprio/checkpoints/best.pt
+Episodes: 2
+Seed: 999
+
+Episode 1/2: fail — cube not lifted (600 steps)
+Episode 2/2: fail — cube not lifted (600 steps)
+
+Success rate: 0/2 (0.0%)

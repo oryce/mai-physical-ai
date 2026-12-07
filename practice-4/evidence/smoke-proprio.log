@@ -1,0 +1,12 @@
+Device: cpu
+Loaded 20 episodes, 784 steps from dataset/pilot_egl
+Loaded 2 episodes, 132 steps from dataset/pilot_final_writer
+
+Обучение: smoke_proprio
+  Train: 784 steps | Eval: 132 steps
+  Epochs: 1 | Batch: 64 | LR: 0.0001
+
+Epoch   1/1 | train_loss: 0.4900 | eval_loss: 0.4500 | 0s
+
+Checkpoint saved: logs/smoke_proprio/checkpoints/last.pt
+Best checkpoint: logs/smoke_proprio/checkpoints/best.pt (epoch 1, eval_loss=0.4500)

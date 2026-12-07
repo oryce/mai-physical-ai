@@ -1,0 +1,117 @@
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+../mai-physical-ai/practice-2/.venv/lib/python3.12/site-packages/jax/_src/core.py:691: RuntimeWarning: overflow encountered in cast
+  c_arg = dtypes.canonicalize_value(arg)
+logs/full_box_target_retry1/model_1000.pt: SR=10/10
+MESA-EGL: warning: Not allowed to force software rendering when API explicitly selects a hardware device.
+
+  0%|          | 0/76 [00:00<?, ?it/s]
+  1%|▏         | 1/76 [00:00<00:13,  5.61it/s]
+  3%|▎         | 2/76 [00:00<00:10,  6.90it/s]
+  4%|▍         | 3/76 [00:00<00:09,  7.59it/s]
+  5%|▌         | 4/76 [00:00<00:08,  8.06it/s]
+  7%|▋         | 5/76 [00:00<00:08,  8.04it/s]
+  8%|▊         | 6/76 [00:00<00:09,  7.56it/s]
+  9%|▉         | 7/76 [00:00<00:08,  7.82it/s]
+ 11%|█         | 8/76 [00:01<00:09,  7.54it/s]
+ 12%|█▏        | 9/76 [00:01<00:09,  7.34it/s]
+ 13%|█▎        | 10/76 [00:01<00:08,  7.36it/s]
+ 14%|█▍        | 11/76 [00:01<00:08,  7.49it/s]
+ 16%|█▌        | 12/76 [00:01<00:08,  7.54it/s]
+ 17%|█▋        | 13/76 [00:01<00:08,  7.71it/s]
+ 18%|█▊        | 14/76 [00:01<00:08,  7.71it/s]
+ 20%|█▉        | 15/76 [00:01<00:07,  8.27it/s]
+ 21%|██        | 16/76 [00:02<00:06,  8.72it/s]
+ 22%|██▏       | 17/76 [00:02<00:07,  8.39it/s]
+ 24%|██▎       | 18/76 [00:02<00:06,  8.50it/s]
+ 25%|██▌       | 19/76 [00:02<00:06,  8.57it/s]
+ 26%|██▋       | 20/76 [00:02<00:06,  8.84it/s]
+ 28%|██▊       | 21/76 [00:02<00:06,  8.82it/s]
+ 29%|██▉       | 22/76 [00:02<00:06,  8.78it/s]
+ 30%|███       | 23/76 [00:02<00:06,  8.42it/s]
+ 32%|███▏      | 24/76 [00:02<00:06,  8.62it/s]
+ 33%|███▎      | 25/76 [00:03<00:05,  8.78it/s]
+ 34%|███▍      | 26/76 [00:03<00:05,  8.51it/s]
+ 36%|███▌      | 27/76 [00:03<00:05,  8.64it/s]
+ 37%|███▋      | 28/76 [00:03<00:05,  8.66it/s]
+ 38%|███▊      | 29/76 [00:03<00:05,  8.47it/s]
+ 39%|███▉      | 30/76 [00:03<00:05,  8.36it/s]
+ 41%|████      | 31/76 [00:03<00:05,  8.51it/s]
+ 42%|████▏     | 32/76 [00:03<00:05,  8.49it/s]
+ 43%|████▎     | 33/76 [00:04<00:05,  8.04it/s]
+ 45%|████▍     | 34/76 [00:04<00:05,  8.16it/s]
+ 46%|████▌     | 35/76 [00:04<00:05,  7.69it/s]
+ 47%|████▋     | 36/76 [00:04<00:05,  7.30it/s]
+ 49%|████▊     | 37/76 [00:04<00:05,  7.39it/s]
+ 50%|█████     | 38/76 [00:04<00:05,  7.25it/s]
+ 51%|█████▏    | 39/76 [00:04<00:05,  7.32it/s]
+ 53%|█████▎    | 40/76 [00:05<00:04,  7.31it/s]
+ 54%|█████▍    | 41/76 [00:05<00:04,  7.62it/s]
+ 55%|█████▌    | 42/76 [00:05<00:04,  7.72it/s]
+ 57%|█████▋    | 43/76 [00:05<00:04,  7.61it/s]
+ 58%|█████▊    | 44/76 [00:05<00:04,  7.61it/s]
+ 59%|█████▉    | 45/76 [00:05<00:04,  7.63it/s]
+ 61%|██████    | 46/76 [00:05<00:03,  7.75it/s]
+ 62%|██████▏   | 47/76 [00:05<00:03,  8.10it/s]
+ 63%|██████▎   | 48/76 [00:06<00:03,  7.75it/s]
+ 64%|██████▍   | 49/76 [00:06<00:03,  8.01it/s]
+ 66%|██████▌   | 50/76 [00:06<00:03,  8.14it/s]
+ 67%|██████▋   | 51/76 [00:06<00:02,  8.55it/s]
+ 68%|██████▊   | 52/76 [00:06<00:02,  8.92it/s]
+ 70%|██████▉   | 53/76 [00:06<00:02,  9.19it/s]
+ 71%|███████   | 54/76 [00:06<00:02,  9.20it/s]
+ 72%|███████▏  | 55/76 [00:06<00:02,  9.42it/s]
+ 74%|███████▎  | 56/76 [00:06<00:02,  9.41it/s]
+ 75%|███████▌  | 57/76 [00:07<00:02,  9.20it/s]
+ 76%|███████▋  | 58/76 [00:07<00:01,  9.08it/s]
+ 78%|███████▊  | 59/76 [00:07<00:01,  9.18it/s]
+ 79%|███████▉  | 60/76 [00:07<00:01,  9.17it/s]
+ 80%|████████  | 61/76 [00:07<00:01,  9.38it/s]
+ 82%|████████▏ | 62/76 [00:07<00:01,  9.54it/s]
+ 84%|████████▍ | 64/76 [00:07<00:01,  9.63it/s]
+ 86%|████████▌ | 65/76 [00:07<00:01,  9.70it/s]
+ 87%|████████▋ | 66/76 [00:07<00:01,  9.65it/s]
+ 89%|████████▉ | 68/76 [00:08<00:00,  9.74it/s]
+ 91%|█████████ | 69/76 [00:08<00:00,  9.73it/s]
+ 92%|█████████▏| 70/76 [00:08<00:00,  9.74it/s]
+ 93%|█████████▎| 71/76 [00:08<00:00,  9.79it/s]
+ 95%|█████████▍| 72/76 [00:08<00:00,  9.73it/s]
+ 96%|█████████▌| 73/76 [00:08<00:00,  9.73it/s]
+ 99%|█████████▊| 75/76 [00:08<00:00,  9.87it/s]
+100%|██████████| 76/76 [00:08<00:00,  9.88it/s]
+100%|██████████| 76/76 [00:08<00:00,  8.47it/s]
+<LOCAL_PATH> RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(

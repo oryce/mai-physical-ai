@@ -1,0 +1,6 @@
+GPU: cuda:0 _CudaDeviceProperties(name='AMD Radeon Graphics', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=63346536-3861-6131-3330-633438353664, L2_cache_size=8MB). Free and total VRAM: (0, 17095983104)
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Loaded bench inputs: 2048 / 458269 frames in 1.54 s
+GPU peak allocated/reserved bytes: 398396416 423624704
+both/identity cuda:0, BF16=True: 767.9 frames/s; 80 batches in 6.67 s, final bench loss=0.103296
+Train-only extrapolation for 100 epochs: 16.58 h

@@ -1,0 +1,4 @@
+test_5 5 134 20 ['observation.images.front', 'observation.state', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'task']
+train_1k 1000 31115 20 ['observation.images.front', 'observation.state', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'task']
+eval 200 6059 20 ['observation.images.front', 'observation.state', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'task']
+train_10k 10000 456149 20 ['observation.images.front', 'observation.state', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'task']

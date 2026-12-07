@@ -1,0 +1,22 @@
+Device: cpu | train: FP32 | eval: FP32
+Loaded 20 episodes, 784 steps from dataset/pilot_egl
+Loaded 2 episodes, 132 steps from dataset/pilot_final_writer
+
+Обучение: smoke_resume_split
+  Train: 784 steps | Eval: 132 steps
+  Epochs: 1–1 | Batch: 64 | LR: 0.0001
+
+Epoch   1/1 | train_loss: 0.489959 | eval_loss: 0.449972 | 0.03s | train data wait 0.00s | eval 0.00s | RSS peak 827 MiB
+Checkpoint saved: logs/smoke_resume_split/checkpoints/last.pt
+Best checkpoint: logs/smoke_resume_split/checkpoints/best.pt (epoch 1, eval_loss=0.449972)
+Device: cpu | train: FP32 | eval: FP32
+Loaded 20 episodes, 784 steps from dataset/pilot_egl
+Loaded 2 episodes, 132 steps from dataset/pilot_final_writer
+
+Обучение: smoke_resume_split
+  Train: 784 steps | Eval: 132 steps
+  Epochs: 2–2 | Batch: 64 | LR: 0.0001
+
+Epoch   2/2 | train_loss: 0.481136 | eval_loss: 0.443488 | 0.03s | train data wait 0.00s | eval 0.00s | RSS peak 827 MiB
+Checkpoint saved: logs/smoke_resume_split/checkpoints/last.pt
+Best checkpoint: logs/smoke_resume_split/checkpoints/best.pt (epoch 2, eval_loss=0.443488)

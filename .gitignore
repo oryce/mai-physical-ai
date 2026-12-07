@@ -1,0 +1,7 @@
+**/__pycache__/
+**/.venv/
+**/.deps/
+**/.hf/
+**/frame-cache/
+**/.jax-cache/
+*.zip

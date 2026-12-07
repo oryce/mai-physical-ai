@@ -1,0 +1,57 @@
+{
+  "default_reference": {
+    "train_mean_reward": 1361.5535888671875,
+    "success_count": 9,
+    "grasp_count": 10,
+    "median_final_error_m": 0.00799718112736987,
+    "num_envs": 4096
+  },
+  "full_scale_64": {
+    "train_mean_reward": 530.9912719726562,
+    "success_count": 0,
+    "grasp_count": 0,
+    "median_final_error_m": 0.3853703251750701,
+    "directory": "logs/full_scale_64",
+    "num_envs": 64,
+    "physics_backend": "jax",
+    "delta_train_mean_reward": -830.5623168945312,
+    "delta_sr_pp": -90
+  },
+  "full_box_target": {
+    "train_mean_reward": 4314.70751953125,
+    "success_count": 10,
+    "grasp_count": 10,
+    "median_final_error_m": 0.00837244054081836,
+    "directory": "logs/full_box_target_retry1",
+    "num_envs": 4096,
+    "physics_backend": "jax",
+    "delta_train_mean_reward": 2953.1539306640625,
+    "delta_sr_pp": 10
+  },
+  "full_qpos": {
+    "train_mean_reward": 4537.27001953125,
+    "success_count": 0,
+    "grasp_count": 0,
+    "median_final_error_m": 0.38523243607214613,
+    "directory": "logs/full_qpos",
+    "num_envs": 4096,
+    "physics_backend": "jax",
+    "delta_train_mean_reward": 3175.7164306640625,
+    "delta_sr_pp": -90
+  },
+  "full_floor": {
+    "train_mean_reward": 1617.03173828125,
+    "success_count": 9,
+    "grasp_count": 10,
+    "median_final_error_m": 0.011392381204130515,
+    "directory": "logs/full_floor_rocm_retry1",
+    "num_envs": 4096,
+    "physics_backend": "jax",
+    "delta_train_mean_reward": 255.4781494140625,
+    "delta_sr_pp": 0
+  },
+  "hypothesis": {
+    "higher_train_mean_reward": true,
+    "lower_sr": false
+  }
+}

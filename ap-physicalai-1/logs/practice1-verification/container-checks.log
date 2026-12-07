@@ -1,0 +1,32 @@
+/workspace
+2.6.0+cpu False
+0.6.2 [CpuDevice(id=0)]
+3.5.0
+8
+........                                                                 [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/jaxopt/__init__.py:59
+  /workspace/.venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+    warnings.warn(
+
+.venv/lib/python3.12/site-packages/wandb/analytics/opentelemetry/opentelemetry_proxy.py:14
+  /workspace/.venv/lib/python3.12/site-packages/wandb/analytics/opentelemetry/opentelemetry_proxy.py:14: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import SeverityNumber
+
+tests/test_env.py::test_observation_size
+tests/test_env.py::test_reset
+tests/test_env.py::test_step
+tests/test_train.py::test_wrapper_creates
+tests/test_train.py::test_short_training
+tests/test_train.py::test_short_training
+  /workspace/.venv/lib/python3.12/site-packages/mujoco_playground/_src/mjx_env.py:143: DeprecationWarning: nconmax will be deprecated in mujoco-mjx>=3.5. Use naconmax instead.
+    data = mjx.make_data(
+
+tests/test_env.py::test_step
+tests/test_train.py::test_short_training
+  /workspace/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+    return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 10 warnings in 66.12s (0:01:06)
+nvidia-smi: unavailable (CPU container)

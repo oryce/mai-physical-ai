@@ -1,0 +1,2 @@
+smoke_both_identity: correct modality, encoder, and train-only mean/std after reload
+smoke_proprio: correct modality, encoder, and train-only mean/std after reload

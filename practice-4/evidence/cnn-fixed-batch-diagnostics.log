@@ -1,0 +1,39 @@
+_CudaDeviceProperties(name='AMD Radeon Graphics', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=63346536-3861-6131-3330-633438353664, L2_cache_size=8MB), checkpoint epoch 2, torch threads 1/24
+Mapped frame cache: ../frame-cache/train_10k-0c387dbce8ca79c5259f.npy
+Loaded 10000 episodes, 458269 steps from dataset/train_10k
+Fixed rows 64, image shape=(64, 3, 84, 84), image dtype=torch.uint8, pinned=(True, True), device layout=channels_last, train autocast=BF16, no checkpoints written
+reference A: 3.561s for 48 batches; 862.7 frames/s
+nonblocking action: 5.235s for 48 batches; 586.8 frames/s
+  maximum differences from reference A: loss=0; model state=5.9604645e-08
+nonblocking action + loss sync every 8: 3.521s for 48 batches; 872.4 frames/s
+  maximum differences from reference A: loss=6.3399784e-05; model state=1.6928101
+reference B: 5.450s for 48 batches; 563.7 frames/s
+  maximum differences from reference A: loss=6.3399784e-05; model state=1.6928101
+Device event medians in ms (RGB H2D+layout, normalize, action H2D, forward+loss, backward, Adam): [0.119, 0.04, 0.049, 38.956, 33.362, 1.181]
+Host medians in ms (launch incl. blocking action, terminal loss sync): [56.482, 17.278]
+[W1207 03:13:08.813424747 collection.cpp:1110] Warning: ROCTracer produced duplicate flow start: 1 (function operator())
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                               aten::to         0.13%     251.765us         1.34%       2.647ms      22.434us           118  
+                                         aten::_to_copy         0.27%     526.409us         1.21%       2.395ms      20.651us           116  
+                                            aten::empty         0.22%     433.747us         0.22%     433.747us       1.185us           366  
+                                            aten::copy_         0.47%     924.116us         1.12%       2.219ms       9.908us           224  
+                                       aten::empty_like         0.07%     130.132us         0.20%     395.535us       1.676us           236  
+                                        aten::expand_as         0.07%     136.622us         0.11%     218.054us     109.027us             2  
+                                           aten::expand         0.04%      83.283us         0.05%      89.843us      22.461us             4  
+                                       aten::as_strided         0.01%      21.710us         0.01%      21.710us       0.543us            40  
+                                         hipMemcpyAsync         0.04%      78.982us         0.04%      78.982us      19.746us             4  
+                                        hipLaunchKernel         0.74%       1.459ms         0.74%       1.459ms       2.516us           580  
+                                    aten::empty_strided         0.23%     455.261us         0.23%     455.261us       1.414us           322  
+                                             aten::div_         0.01%      27.609us         0.02%      35.950us      17.975us             2  
+                                    hipMemcpyWithStream        21.98%      43.428ms        21.98%      43.428ms      10.857ms             4  
+                     Optimizer.zero_grad#Adam.zero_grad         0.15%     294.274us         0.15%     294.274us     147.137us             2  
+                                           aten::conv2d         0.06%     125.063us        28.98%      57.250ms     715.620us            80  
+                                      aten::convolution         0.08%     158.033us        14.36%      28.367ms     709.168us            40  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 197.551ms
+
+Prefetch fixed 24 batches, workers=0: startup=0.000s, last 20 batches=1.855s, data wait=0.059s, maximum loss difference=0
+Prefetch fixed 24 batches, workers=1: startup=0.019s, last 20 batches=2.382s, data wait=0.004s, maximum loss difference=0
+Prefetch fixed 24 batches, workers=0: startup=0.000s, last 20 batches=1.500s, data wait=0.017s, maximum loss difference=0

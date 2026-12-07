@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+  File "<string>", line 188, in <module>
+  File "/usr/local/lib/python3.13/dist-packages/rsl_rl/runners/on_policy_runner.py", line 108, in learn
+    raise_if_nonfinite(nonfinite)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/rsl_rl/utils/utils.py", line 319, in raise_if_nonfinite
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: The rewards returned by the environment contained NaN or Inf values. This usually indicates a bug in the environment's step() or reset() function.

@@ -1,0 +1,4 @@
+Loaded 20 episodes, 784 steps from dataset/pilot_egl
+Loaded bench inputs: 784 / 784 frames in 0.52 s
+proprio/mlp cpu, BF16=False: 88390.8 frames/s; 10 batches in 0.01 s, final bench loss=0.483061
+Train-only extrapolation for 100 epochs: 0.00 h

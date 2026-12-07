@@ -1,0 +1,15 @@
+{
+  "bad_reward_indices": [],
+  "failing_env_state_finite": {
+    "reward": {},
+    "done": {},
+    "qpos": {},
+    "qvel": {},
+    "ctrl": {},
+    "box_target": {},
+    "gripper_box": {},
+    "no_floor_collision": {},
+    "out_of_bounds": {},
+    "robot_target_qpos": {}
+  }
+}

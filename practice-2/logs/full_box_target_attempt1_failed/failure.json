@@ -1,0 +1,8 @@
+{
+  "error": "ValueError(\"The rewards returned by the environment contained NaN or Inf values. This usually indicates a bug in the environment's step() or reset() function.\")",
+  "last_recorded_iteration": 23,
+  "last_recorded_mean_reward_not_final": 308.80426025390625,
+  "checkpoints": [
+    "model_0.pt"
+  ]
+}

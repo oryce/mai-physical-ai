@@ -1,0 +1,9 @@
+Commands: x y z open|close [steps], or quit.
+Order of coordinates: grasp point, cube, goal (metres).
+(np.float64(0.5545), np.float64(-0.0), np.float64(0.5215)) (np.float64(0.3383), np.float64(0.0366), np.float64(0.425)) (np.float64(0.3875), np.float64(0.0856), np.float64(0.55))
+> (np.float64(0.3393), np.float64(0.0365), np.float64(0.5164)) (np.float64(0.3383), np.float64(0.0366), np.float64(0.4199)) (np.float64(0.3875), np.float64(0.0856), np.float64(0.55))
+> (np.float64(0.3379), np.float64(0.0365), np.float64(0.4208)) (np.float64(0.3383), np.float64(0.0366), np.float64(0.4199)) (np.float64(0.3875), np.float64(0.0856), np.float64(0.55))
+> (np.float64(0.3378), np.float64(0.0365), np.float64(0.4207)) (np.float64(0.3378), np.float64(0.0366), np.float64(0.4199)) (np.float64(0.3875), np.float64(0.0856), np.float64(0.55))
+> (np.float64(0.3385), np.float64(0.0366), np.float64(0.5654)) (np.float64(0.338), np.float64(0.0382), np.float64(0.5585)) (np.float64(0.3875), np.float64(0.0856), np.float64(0.55))
+> Эпизод сохранён: dataset/manual/episode_0000.npz (58 шагов)
+Success at step 58 after 27.2 seconds.
