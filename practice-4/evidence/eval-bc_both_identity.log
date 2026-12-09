@@ -1,0 +1,3 @@
+Mapped frame cache: ../frame-cache/eval-03227b6de953331c1fa8.npy
+Loaded 200 episodes, 9712 steps from dataset/eval
+FP32 eval MSE: 0.01172419 on 9712 frames; epoch=99; checkpoint eval=0.011724188363047615
